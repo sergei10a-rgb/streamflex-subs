@@ -1,0 +1,11 @@
+{
+  "subs": [
+    {
+      "sha8": "0cdfb612",
+      "sha256": "0cdfb612700456b7ab25d315bc86e7520845d0486ccab7c69bca041394d941cf",
+      "model": "auto",
+      "target_language": "mn",
+      "translated_at": "2026-12-13"
+    }
+  ]
+}
