@@ -1,10 +1,11 @@
 {
+  "tmdb_id": 2734,
+  "media_type": "tv",
   "subs": [
     {
       "sha8": "4f38bcb0",
       "sha256": "4f38bcb0da5a29fb15b1bfd118cbf91a30c003b49dca72a323759cdb7cc4b790",
       "model": "auto",
-      "target_language": "mn",
       "translated_at": "2026-12-15"
     }
   ]
