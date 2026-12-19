@@ -1,0 +1,11 @@
+{
+  "tmdb_id": 5,
+  "media_type": "movie",
+  "season": null,
+  "episode": null,
+  "sha256": "5e7673e86b18c4436bc91bd14c4f3053186a8bb1fa6d9deaa046a5303a511c3d",
+  "model": "auto",
+  "source_language": "en",
+  "target_language": "mn",
+  "translated_at_day": "2026-12-19"
+}
