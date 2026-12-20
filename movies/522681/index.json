@@ -1,0 +1,11 @@
+{
+  "subs": [
+    {
+      "sha8": "fecade53",
+      "sha256": "fecade53f4f29ab0d23b7deaae310b1943c35f3dc9124f6573adba52ed97b530",
+      "model": "auto",
+      "target_language": "mn",
+      "translated_at": "2026-12-20"
+    }
+  ]
+}
