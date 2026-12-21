@@ -1,10 +1,11 @@
 {
+  "tmdb_id": 9593,
+  "media_type": "movie",
   "subs": [
     {
       "sha8": "0c28a5be",
       "sha256": "0c28a5be3c2810613070375b9fe2d723fc67fa0efa0c5599c504d6a554cd212b",
       "model": "auto",
-      "target_language": "mn",
       "translated_at": "2026-12-21"
     }
   ]
